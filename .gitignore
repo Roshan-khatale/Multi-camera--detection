@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Model weights and data
+*.pt
+*.pth
+*.onnx
+*.weights
+yolov8*.pt
+
+# Persistent data
+persistent_gallery.pkl
+*.pkl
+
+# Video files
+*.mp4
+*.avi
+*.mov
+temp_*.mp4
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/

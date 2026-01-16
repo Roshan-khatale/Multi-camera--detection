@@ -1,0 +1,23 @@
+# Deep Learning & Computer Vision
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+
+# Re-Identification
+torchreid
+tensorboard
+
+# Tracking (ByteTrack dependencies)
+lap
+cython-bbox
+filterpy
+
+# Scientific Computing
+numpy>=1.24.0,<2.0  # Pin to 1.x for torchreid compatibility
+scipy>=1.10.0
+
+# Utilities
+Pillow>=9.5.0
+PyYAML
+streamlit>=1.28.0
